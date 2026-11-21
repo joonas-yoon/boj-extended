@@ -11,6 +11,7 @@
       "matches": [
         "https://www.acmicpc.net/?",
         "https://www.acmicpc.net/*",
+        "https://acmicpc.net/?",
         "https://acmicpc.net/*"
       ],
       "all_frames": true,
@@ -36,6 +37,7 @@
       "matches": [
         "https://www.acmicpc.net/?",
         "https://www.acmicpc.net/*",
+        "https://acmicpc.net/?",
         "https://acmicpc.net/*"
       ],
       "all_frames": true,
@@ -99,6 +101,7 @@
   "host_permissions": [
     "https://www.acmicpc.net/?",
     "https://www.acmicpc.net/*",
+    "https://acmicpc.net/?",
     "https://acmicpc.net/*",
     "https://solved.ac/api/v3/*"
   ],
